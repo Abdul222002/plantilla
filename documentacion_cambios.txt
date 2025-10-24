@@ -1,0 +1,66 @@
+Cambios realizados en el template Massively HTML5 UP (documentación detallada)
+
+Título principal del intro:
+Descripción: Se personalizó el título principal de la página de inicio para mostrar un mensaje propio en lugar del nombre del template.
+Original:
+<h1>Massively by HTML5 UP</h1>
+Modificado:
+<h1>Hola que tal estais me llamo Cristiano</h1>
+
+Primer enlace de navegación:
+Descripción: Se cambió el primer enlace del menú principal para personalizar la bienvenida del usuario.
+Original:
+<li class="active"><a href="index.html">Welcome</a></li>
+Modificado:
+<li class="active"><a href="index.html">Hola que rico soy y que guapo</a></li>
+
+Artículo destacado (Featured Post):
+Descripción: Se personalizó el título y contenido del post destacado para que muestre un mensaje propio, manteniendo la estructura HTML original.
+Título original:
+<h2><a href="#">Sed magna lorem</a></h2>
+Título modificado:
+<h2><a href="#">Ruben es una persona<br />maravillosa</a></h2>
+Contenido modificado (ejemplo):
+<p>Aenean ornare velit lacus varius enim ullamcorper proin aliquam<br />facilisis ante sed etiam magna interdum congue. Lorem ipsum dolor<br />amet nullam sed etiam veroeros.</p>
+
+Botón de acción en post de ejemplo:
+Descripción: Se cambió el texto del botón de acción para reflejar un mensaje personalizado en lugar del genérico “Full Story”.
+Original:
+<li><a href="#" class="button">Full Story</a></li>
+Modificado:
+<li><a href="#" class="button">Fuera de serie</a></li>
+
+Fuente del sitio:
+Descripción: Se cambió completamente la tipografía del sitio para darle un estilo diferente y más personalizado.
+Original:
+@import url("https://fonts.googleapis.com/css?family=Merriweather:300,700,300italic,700italic|Source+Sans+Pro:900");
+Modificado:
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:wght@300;400;700&display=swap");
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lobster', cursive;
+}
+
+Colores personalizados:
+Descripción: Se modificaron algunos colores de elementos del azul original a rojo, para dar un estilo visual distinto y más llamativo.
+Original (ejemplo de azul):
+.button {
+    background-color: #007acc;
+}
+Modificado (rojo):
+.button {
+    background-color: #ff0000;
+}
+
+Resumen visual:
+- Títulos y algunos textos de los posts se han personalizado.
+- Botones de acción en los posts tienen textos personalizados.
+- Primer enlace del menú principal modificado.
+- Fuente global y de títulos cambiada para darle un estilo completamente diferente.
+- Colores de elementos modificados de azul a rojo.
+
+Nota: Las imágenes y el resto del footer, contacto y enlaces sociales se mantienen igual que en el template original.
